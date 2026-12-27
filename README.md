@@ -3,7 +3,9 @@
 プレゼン中に、画面の好きな場所を赤い四角で囲む macOS のメニューバーアプリ（macOS 13 以降）。
 
 ```sh
-make run
+make run        # ビルドして起動
+make install    # /Applications に入れて起動し、ログイン時に自動起動する
+make uninstall  # アプリと自動起動の設定を削除する
 ```
 
 | 操作 | キー |
